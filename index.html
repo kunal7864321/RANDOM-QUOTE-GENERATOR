@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Random Quote Generator — Animatic UI</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <div class="card" id="quoteCard" aria-live="polite">
+        <div class="quote-mark">“</div>
+        <p class="quote-text" id="quoteText">Loading inspirational quote…</p>
+        <p class="quote-author" id="quoteAuthor"></p>
+        <div class="controls">
+          <button id="newQuote" class="btn primary">New Quote</button>
+          <div class="side">
+            <button id="copyBtn" class="btn">Copy</button>
+            <a id="tweetBtn" class="btn" target="_blank" rel="noopener">Tweet</a>
+          </div>
+        </div>
+      </div>
+      <div class="credit">Local + quotable.io</div>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
